@@ -1,5 +1,5 @@
 # Objects in Perl
-Object-oriented programming in Perl relies on three core parts: a package (the class), a reference (usually a hashref storing attributes), and the bless function (which ties that reference to the package). [1](https://perldoc.perl.org/perlootut)
+Object-oriented programming in Perl relies on three core parts: a package (the class), a reference (usually a hashref storing attributes), and the bless function (which ties that reference to the package). [[1](https://perldoc.perl.org/perlootut)]
 
 Perl classes are usually saved with the ".pm" file extension, which stands for "Perl Module".
 
@@ -59,7 +59,7 @@ package Person {
 1; 
 ```
 ## String Methods
-When working with objects, more often than not we want them to be readable and interpretable. A common method is applying the `overload` module (built-in Perl library), that allows us to use the `stringify` subroutine. [2](https://perlmaven.com/stringification-in-classic-perl-oop)
+When working with objects, more often than not we want them to be readable and interpretable. A common method is to use the `overload` module (a built-in Perl library), which lets us use the `stringify` subroutine. [[2](https://perlmaven.com/stringification-in-classic-perl-oop)]
 
 Given that we have a Date class:
 ```perl
@@ -73,7 +73,7 @@ sub stringify {
 ```
 
 ## Inheritance
-In our first example we created a Person class. We can inherit the attributes of a Person class into a separate Student class. This follows the object design structure: "A Person *is a* student."
+In our first example, we created a Person class. We can inherit the Person class's attributes into a separate Student class. This follows the object design structure: "A Person *is a* student."
 
 We use two keywords to implement inheritance: `use parent '<name of parent file>'` and `SUPER::new()`.
 
