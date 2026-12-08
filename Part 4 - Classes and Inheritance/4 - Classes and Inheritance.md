@@ -1,5 +1,5 @@
 # Objects in Perl
-Object-oriented programming in Perl relies on three core parts: a package (the class), a reference (usually a hashref storing attributes), and the bless function (which ties that reference to the package).
+Object-oriented programming in Perl relies on three core parts: a package (the class), a reference (usually a hashref storing attributes), and the bless function (which ties that reference to the package). [1]
 
 Perl classes are usually saved with the ".pm" file extension, which stands for "Perl Module".
 
@@ -59,7 +59,7 @@ package Person {
 1; 
 ```
 ## String Methods
-When working with objects, more often than not we want them to be readable and interpretable. A common method is applying the `overload` module (built-in Perl library), that allows us to use the `stringify` subroutine. [1]
+When working with objects, more often than not we want them to be readable and interpretable. A common method is applying the `overload` module (built-in Perl library), that allows us to use the `stringify` subroutine. [2]
 
 Given that we have a Date class:
 ```perl
@@ -130,4 +130,5 @@ package Student {
 
 
 ## References
-[1] https://perlmaven.com/stringification-in-classic-perl-oop \
+[1] https://perldoc.perl.org/perlootut
+[2] https://perlmaven.com/stringification-in-classic-perl-oop 
