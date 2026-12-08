@@ -4,6 +4,7 @@ This is an undergraduate project going over the programming language Perl.
 1. [Variables and Data Types](Part%201%20-%20Variables%20and%20Data%20Types/README.md)
 2. [Conditional Statements and Loops](Part%202%20-%20Conditional%20Statements%20and%20Loops/README.md)
 3. [Functions and Subroutines](Part%203%20-%20Functions%20and%20Subroutines/README.md)
+4. [Classes and Inheritance](Part%204%20-%20Classes%20and%20Inheritance/README.md)
    
 ## About Perl
 Perl is an interpreted programming language created by Larry Wall in 1987. Perl stands for *Practical Extraction and Report Language*, as the developer wanted an easy way to extract and manipulate text data on the UNIX operating system. [[1](https://www.shlomifish.org/lecture/Perl/Newbies/lecture1/intro/history.html)]
